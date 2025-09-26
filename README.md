@@ -7,9 +7,6 @@
 ```yaml
 Name: Md Khairul Bashar
 Located_in: Dhaka, Bangladesh
-  
-currently_learning: 
-  - "Next.js 15"
 ```
 
 <br clear="right"/>
