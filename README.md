@@ -12,12 +12,14 @@ Frontend-focused developer working with React & Next.js, and building scalable b
 
 <div align="center">
   <img 
-    src="https://github-readme-stats.vercel.app/api?username=knaeeim&theme=dark&hide_border=false&include_all_commits=true&count_private=true](https://github-readme-stats-fast.vercel.app/api?username=knaeeim&show_icons=true&theme=tokyonight"
+    src="https://github-readme-stats-fast.vercel.app/api?username=knaeeim&show_icons=true&theme=tokyonight"
     height="165"
+    alt="GitHub Stats"
   />
   <img 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=knaeeim&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact"
+    src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=knaeeim&layout=compact&theme=tokyonight"
     height="165"
+    alt="Top Languages"
   />
 </div>
 
@@ -25,7 +27,8 @@ Frontend-focused developer working with React & Next.js, and building scalable b
 
 <div align="center">
   <img 
-    src="https://nirzak-streak-stats.vercel.app/?user=knaeeim&theme=dark&hide_border=false"
+    src="https://github-readme-stats-fast.vercel.app/api/streak?username=knaeeim&theme=tokyonight"
+    alt="GitHub Streak"
   />
 </div>
 
