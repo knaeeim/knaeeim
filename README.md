@@ -12,7 +12,7 @@ Frontend-focused developer working with React & Next.js, and building scalable b
 
 <div align="center">
   <img 
-    src="https://github-readme-stats.vercel.app/api?username=knaeeim&theme=dark&hide_border=false&include_all_commits=true&count_private=true"
+    src="https://github-readme-stats.vercel.app/api?username=knaeeim&theme=dark&hide_border=false&include_all_commits=true&count_private=true](https://github-readme-stats-fast.vercel.app/api?username=knaeeim&show_icons=true&theme=tokyonight"
     height="165"
   />
   <img 
