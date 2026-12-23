@@ -1,4 +1,4 @@
-# Hi, I'm Khairul Naeeim 👋
+# Hi, I'm Khairul Bashar 👋
 
 ### Full-Stack Developer | React · Next.js · Node.js · PostgreSQL
 
