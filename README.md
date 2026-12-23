@@ -8,7 +8,7 @@ I build web applications end to end, from responsive React and Next.js interface
 - ⚙️ **Backend:** Node.js and Express with a modular architecture, plus earlier experience with Django
 - 🗄️ **Database:** PostgreSQL and MongoDB, with Prisma as my ORM
 - 👨‍🏫 **Teaching:** Former MERN Stack instructor at bdCalling Academy, where I taught 100+ students clean architecture, API development and real-world projects
-- 🧩 **Problem solving:** 500+ DSA problems solved in C++ on Codeforces, CodeChef and LeetCode, including a 62-day streak
+- 🧩 **Problem solving:** 600+ DSA problems solved in C++ on Codeforces, CodeChef and LeetCode, including a 62-day streak
 
 ## 📫 Get in Touch
 
